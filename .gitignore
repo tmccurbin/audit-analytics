@@ -1,1 +1,32 @@
-PLAN.md
+# Secrets / environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Dagster
+dagster_home/
+
+# Generated data artifacts
+data/
+*.duckdb
+*.duckdb.wal
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
